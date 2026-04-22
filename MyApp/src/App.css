@@ -1,0 +1,158 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  color: #1e293b; 
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  color: #1e293b; 
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.stats {
+  display: flex;
+  justify-content: center; 
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.stats div {
+  flex: 1;
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+  color: #1e293b; 
+  transition: 0.3s;
+}
+
+.stats div:hover {
+  background: #e2e8f0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+thead {
+  background: #6366f1;
+  color: white;
+}
+
+th {
+  color: white;
+}
+
+td {
+  color: #1e293b;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+tbody tr {
+  background: #ffffff;
+  transition: 0.2s;
+}
+
+tbody tr:hover {
+  background: #f9fafb;
+}
+
+.pass {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.fail {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  outline: none;
+  background: #f8fafc;
+  color: #1e293b;
+  transition: 0.2s;
+}
+
+input::placeholder {
+  color: #64748b;
+}
+
+input:focus {
+  border-color: #6366f1;
+  background: #ffffff;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-left: 6px;
+}
+
+button:hover {
+  background: #4f46e5;
+  transform: scale(1.05);
+}
+
+form {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+form input {
+  flex: 1;
+}
+
+form button {
+  background: #22c55e;
+}
+
+form button:hover {
+  background: #16a34a;
+}
